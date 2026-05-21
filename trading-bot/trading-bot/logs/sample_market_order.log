@@ -1,0 +1,6 @@
+2025-05-21 10:12:03 | INFO     | bot.logging_config | setup_logging:52 | Logging initialised — file: logs/trading_bot_20250521.log
+2025-05-21 10:12:03 | INFO     | bot.client | __init__:57 | Binance Futures Testnet client initialised (base_url=https://testnet.binancefuture.com)
+2025-05-21 10:12:03 | INFO     | bot.orders | place_market_order:85 | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2025-05-21 10:12:03 | DEBUG    | bot.client | _request:101 | → POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1716286323412}
+2025-05-21 10:12:04 | DEBUG    | bot.client | _request:115 | ← POST /fapi/v1/order | status=200 | body={"orderId":4615606746,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Cb7ytekJa1b2c3d4e5","price":"0","avgPrice":"67342.50000","origQty":"0.001","executedQty":"0.001","cumQuote":"67.34250","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"NONE","goodTillDate":0,"updateTime":1716286324011}
+2025-05-21 10:12:04 | INFO     | bot.orders | place_market_order:96 | MARKET order placed | orderId=4615606746 status=FILLED executedQty=0.001 avgPrice=67342.50000
